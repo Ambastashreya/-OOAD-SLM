@@ -17,7 +17,7 @@ trainer = BpeTrainer(
 
 # Learn vocabulary from OUR OOAD book
 tokenizer.train(
-    files=["data/ooad_clean.txt"],
+    files=["data/ooad_clean_v2.txt"],
     trainer=trainer
 )
 

@@ -1,1 +1,18 @@
-﻿.venv/
+﻿# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Large/raw dataset files
+data/ooad_book.pdf
+data/ooad_corpus.txt
+data/ooad_clean.txt
+data/ooad_clean_v2.txt
+data/train_data.pt
+data/val_data.pt
+
+# Training checkpoints
+model/checkpoint_*.pt
+model/final_ooad_gpt.pt
